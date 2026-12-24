@@ -1,0 +1,6 @@
+{
+  "name": "AffectSignal",
+  "description": "Text Emotion Intelligence & Analytics Platform — Every word carries a signal. Powered by classical machine learning (TF-IDF + Linear SVM).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
